@@ -3,7 +3,7 @@ import React from 'react';
 const Installation = () => {
     return (
         <div>
-            <h3 cla>This is installation</h3>
+            <h3 className=''>This is installation</h3>
         </div>
     );
 };

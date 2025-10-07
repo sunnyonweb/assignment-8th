@@ -1,9 +1,13 @@
 import React from 'react';
+import { NavLink } from 'react-router';
+import logo from '../../assets/logo.png'
+import gitlogo from '../../assets/gitlogo.png'
 
 const Header = () => {
     return (
-        <div>
-            <div className="navbar bg-base-100 shadow-sm">
+        <div className='bg-base-100 shadow-sm'>
+            <div className='w-11/12 mx-auto'>
+                <div className="navbar ">
                 <div className="navbar-start">
                     <div className="dropdown">
                     <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -12,38 +16,38 @@ const Header = () => {
                     <ul
                         tabIndex={0}
                         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-                        <li><a>Item 1</a></li>
-                        <li>
-                        <a>Parent</a>
-                        <ul className="p-2">
-                            <li><a>Submenu 1</a></li>
-                            <li><a>Submenu 2</a></li>
-                        </ul>
-                        </li>
-                        <li><a>Item 3</a></li>
+
+                        <li><NavLink to={'/'}>Home</NavLink></li>
+
+                        <li><NavLink to={'/apps'}>Apps</NavLink></li>
+
+                        <li><NavLink to={'/installation'}>Installation</NavLink></li>
+
                     </ul>
                     </div>
-                    <a className="btn btn-ghost text-xl">daisyUI</a>
+                    <a className="flex justify-center items-center text-xl space-x-2 font-semibold">
+                        <img src={logo} alt="Logo" className='h-10 w-auto'/>
+                        <h3 className='bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent'>App Store</h3>
+                    </a>
                 </div>
                 <div className="navbar-center hidden lg:flex">
-                    <ul className="menu menu-horizontal px-1">
-                    <li><a>Item 1</a></li>
-                    <li>
-                        <details>
-                        <summary>Parent</summary>
-                        <ul className="p-2">
-                            <li><a>Submenu 1</a></li>
-                            <li><a>Submenu 2</a></li>
-                        </ul>
-                        </details>
-                    </li>
-                    <li><a>Item 3</a></li>
+                    <ul className="menu menu-horizontal px-1 font-semibold">
+
+                        <li><NavLink to={'/'}>Home</NavLink></li>
+
+                        <li><NavLink to={'/apps'}>Apps</NavLink></li>
+
+                        <li><NavLink to={'/installation'}>Installation</NavLink></li>
                     </ul>
                 </div>
                 <div className="navbar-end">
-                    <a className="btn">Button</a>
+                    <a href='https://github.com/sunnyonweb' className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white rounded-lg">
+                        <img src={gitlogo} alt="" />
+                        Contribute
+                        </a>
                 </div>
                 </div>
+            </div>
         </div>
     );
 };
