@@ -7,6 +7,7 @@ import Root from './Component/Root/Root.jsx'
 import Home from './Component/Home/Home.jsx'
 import Apps from './Component/Apps/Apps.jsx'
 import Installation from './Component/Installation/Installation.jsx'
+import ErrorPage from './Component/Errorpage/ErrorPage.jsx'
 
 
 
@@ -15,10 +16,24 @@ const router = createBrowserRouter([
   {
     path:'/',
     Component: Root,
+    errorElement:<ErrorPage/>,
+    hydrateFallbackElement: <p>Loading...</p>,
+    
     children: [
-      {index: true, Component: Home},
-      {path:'apps', Component: Apps},
-      {path:'installation', Component: Installation}
+      {
+        index: true,
+        loader: () => fetch('/trendingApp.json'),
+        Component: Home
+      },
+      {
+        path:'apps',
+        loader: () => fetch('/app.json'),
+        Component: Apps
+      },
+      {
+        path:'installation',
+         Component: Installation
+      }
     ]
   }
 ])

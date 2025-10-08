@@ -3,7 +3,7 @@ import { Link } from 'react-router';
 
 const Footer = () => {
     return (
-        <div className='bg-base-100 shadow-sm'>
+        <div className='bg-base-100 shadow-2xl'>
             <div className='w-11/12 mx-auto'>
                 <footer className="footer footer-horizontal footer-center text-base-content rounded p-10">
                     <nav className="grid grid-flow-col gap-4">

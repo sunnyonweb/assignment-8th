@@ -1,0 +1,146 @@
+[
+  {
+    "image": "https://i.ibb.co/TZPtwyt/Whatsapp-Feature.webp",
+    "title": "WhatsApp Messenger",
+    "companyName": "WhatsApp LLC",
+    "id": 1,
+    "description": "Simple, reliable, private messaging and calling app for staying connected.",
+    "size": 45,
+    "reviews": 4.0,
+    "ratingAvg": 4.3,
+    "downloads": "5M",
+    "ratings": [
+      { "name": "1 star", "count": 4000000 },
+      { "name": "2 star", "count": 3000000 },
+      { "name": "3 star", "count": 9000000 },
+      { "name": "4 star", "count": 20000000 },
+      { "name": "5 star", "count": 150000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/fV6v29wS/INSTRAGRAM.jpg",
+    "title": "Instagram",
+    "companyName": "Instagram",
+    "id": 2,
+    "description": "Share photos and videos, follow friends, and discover trends and creators.",
+    "size": 60,
+    "reviews": 150000000,
+    "ratingAvg": 4.0,
+    "downloads": "3M",
+    "ratings": [
+      { "name": "1 star", "count": 6000000 },
+      { "name": "2 star", "count": 4000000 },
+      { "name": "3 star", "count": 8000000 },
+      { "name": "4 star", "count": 25000000 },
+      { "name": "5 star", "count": 120000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/wZJ2kkFK/tiktok.jpg",
+    "title": "TikTok",
+    "companyName": "TikTok Pte. Ltd.",
+    "id": 3,
+    "description": "Watch, create, and share short videos that entertain and inspire creativity.",
+    "size": 90,
+    "reviews": 120000000,
+    "ratingAvg": 4.4,
+    "downloads": "2M",
+    "ratings": [
+      { "name": "1 star", "count": 3000000 },
+      { "name": "2 star", "count": 2000000 },
+      { "name": "3 star", "count": 5000000 },
+      { "name": "4 star", "count": 15000000 },
+      { "name": "5 star", "count": 95000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/QvGZjPpB/Spotify.jpg",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "id": 4,
+    "description": "Stream millions of songs and podcasts for free or go premium for offline mode.",
+    "size": 50,
+    "reviews": 29000000,
+    "ratingAvg": 4.5,
+    "downloads": "4M",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 1000000 },
+      { "name": "4 star", "count": 4000000 },
+      { "name": "5 star", "count": 23000000 }
+    ]
+  },
+  {
+    "image": "https://variety.com/wp-content/uploads/2022/07/YouTube-Alphabet-earnings.jpg",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 5,
+    "description": "Watch your favorite videos, create content, and explore trending topics globally.",
+    "size": 42,
+    "reviews": 145000000,
+    "ratingAvg": 4.2,
+    "downloads": "2M",
+    "ratings": [
+      { "name": "1 star", "count": 5000000 },
+      { "name": "2 star", "count": 4000000 },
+      { "name": "3 star", "count": 8000000 },
+      { "name": "4 star", "count": 22000000 },
+      { "name": "5 star", "count": 110000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/VWsTMbZ6/Telegram-review.png",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "id": 6,
+    "description": "Fast, secure messaging app with unlimited cloud storage and large file sharing.",
+    "size": 35,
+    "reviews": 11000000,
+    "ratingAvg": 4.6,
+    "downloads": "3M",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 2000000 },
+      { "name": "5 star", "count": 8500000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/5h5GdKdJ/Snapchat.jpg",
+    "title": "Snapchat",
+    "companyName": "Snap Inc",
+    "id": 7,
+    "description": "Share moments, chat instantly, and discover new friends and creative filters.",
+    "size": 70,
+    "reviews": 32000000,
+    "ratingAvg": 4.1,
+    "downloads": "4M",
+    "ratings": [
+      { "name": "1 star", "count": 1000000 },
+      { "name": "2 star", "count": 700000 },
+      { "name": "3 star", "count": 2000000 },
+      { "name": "4 star", "count": 4000000 },
+      { "name": "5 star", "count": 24000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/SDtHnj5W/Netflix.webp",
+    "title": "Netflix",
+    "companyName": "Netflix, Inc.",
+    "id": 8,
+    "description": "Stream unlimited movies and TV shows on your device with a Netflix subscription.",
+    "size": 60,
+    "reviews": 13000000,
+    "ratingAvg": 4.4,
+    "downloads": "3M",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 250000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 9000000 }
+    ]
+  }
+]
