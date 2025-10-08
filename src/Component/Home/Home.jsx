@@ -1,9 +1,12 @@
 import React from 'react';
+import Banner from './Banner';
 
 const Home = () => {
     return (
-        <div>
-            <h3>This is home</h3>
+        <div className='bg-[#f5f5f5]'>
+            <div className='w-11/12 mx-auto'>
+                <Banner></Banner>
+            </div>
         </div>
     );
 };

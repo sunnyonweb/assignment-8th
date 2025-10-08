@@ -25,7 +25,7 @@ const Header = () => {
 
                     </ul>
                     </div>
-                    <a className="flex justify-center items-center text-xl space-x-2 font-semibold">
+                    <a href='/' className="flex justify-center items-center text-xl space-x-2 font-semibold">
                         <img src={logo} alt="Logo" className='h-10 w-auto'/>
                         <h3 className='bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent'>App Store</h3>
                     </a>
