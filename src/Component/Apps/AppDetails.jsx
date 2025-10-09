@@ -1,22 +1,22 @@
-import React, { useState, useEffect } from 'react'; // ✅ Added useState, useEffect import
+import React, { useState, useEffect } from 'react'; 
 import { useLoaderData } from 'react-router';
 import dImg from '../../assets/icon-downloads.png';
 import rImg from '../../assets/icon-ratings.png';
 import lImg from '../../assets/icon-review.png';
 import RatingsChart from '../Home/RatingsChart';
-import { useLocalStorage } from '../../Hook/useLocalStorage'; // ✅ Import custom hook
-import toast from 'react-hot-toast'; // ✅ Import toast
+import { useLocalStorage } from '../../Hook/useLocalStorage'; 
+import toast from 'react-hot-toast'; 
 
 const AppDetails = () => {
   const app = useLoaderData(); 
 
-  // ✅ LocalStorage state for installed apps
+  
   const [installedApps, setInstalledApps] = useLocalStorage('installedApps', []); 
 
-  // ✅ Track if this specific app is installed
+  
   const [isInstalled, setIsInstalled] = useState(false);
 
-  // ✅ Check on component mount if this app is already installed
+  
   useEffect(() => {
     if (app && installedApps.find(a => a.id === app.id)) {
       setIsInstalled(true);
@@ -27,13 +27,13 @@ const AppDetails = () => {
 
   const { image, title, downloads, ratingAvg, companyName, description, size, reviews, ratings } = app;
 
-  // ✅ Install button handler
+  // 
   const handleInstall = () => {
     if (!installedApps.find(a => a.id === app.id)) {
       const updatedApps = [...installedApps, app];
-      setInstalledApps(updatedApps); // ✅ Save to localStorage
-      setIsInstalled(true); // ✅ Disable button
-      toast.success(`${title} installed successfully!`); // ✅ Show toast
+      setInstalledApps(updatedApps); // 
+      setIsInstalled(true); // 
+      toast.success(`${title} installed successfully!`); 
     }
   };
 

@@ -19,7 +19,7 @@ const router = createBrowserRouter([
     path:'/',
     Component: Root,
     errorElement:<ErrorPage/>,
-    hydrateFallbackElement: <p>Loading...</p>,
+    hydrateFallbackElement: <span className="loading loading-spinner text-success"></span>,
     
     children: [
       {

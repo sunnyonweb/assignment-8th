@@ -4,16 +4,16 @@ import toast from 'react-hot-toast';
 
 const Installation = () => {
   const [installedApps, setInstalledApps] = useLocalStorage('installedApps', []);
-  const [sortBy, setSortBy] = useState('default');
+  const [sortBy, setSortBy] = useState('downloads-high');
   const [apps, setApps] = useState([]);
 
   useEffect(() => {
     let sortedApps = [...installedApps];
 
-    if (sortBy === 'size') {
-      sortedApps.sort((a, b) => a.size - b.size); // ascending by size
-    } else if (sortBy === 'name') {
-      sortedApps.sort((a, b) => a.title.localeCompare(b.title)); // alphabetical
+    if (sortBy === 'downloads-high') {
+      sortedApps.sort((a, b) => b.downloads - a.downloads); 
+    } else if (sortBy === 'downloads-low') {
+      sortedApps.sort((a, b) => a.downloads - b.downloads); 
     }
 
     setApps(sortedApps);
@@ -28,10 +28,12 @@ const Installation = () => {
   return (
     <div className='bg-[#F1F5E8] min-h-screen'>
       <div className='w-11/12 mx-auto pt-16'>
+        {/* Header */}
         <div className='text-center pb-10'>
-            <h1 className='text-4xl font-bold mb-4'>Your Install Apps</h1>
-            <p className='text-[#627382] '>Explore All Trending Apps on the Market developed by us</p>
+          <h1 className='text-4xl font-bold mb-4'>Your Installed Apps</h1>
+          <p className='text-[#627382]'>Explore all trending apps on the market developed by us</p>
         </div>
+
         {/* Top Section */}
         <div className='flex justify-between items-center mb-8'>
           <h3 className='font-bold text-lg'>{apps.length} Apps Found</h3>
@@ -41,9 +43,8 @@ const Installation = () => {
             onChange={(e) => setSortBy(e.target.value)}
             className='border border-gray-300 rounded-lg p-2 bg-white cursor-pointer'
           >
-            <option value="default">Sort By</option>
-            <option value="size">Size</option>
-            <option value="name">Name</option>
+            <option value="downloads-high">High-Low</option>
+            <option value="downloads-low">Low-High</option>
           </select>
         </div>
 
