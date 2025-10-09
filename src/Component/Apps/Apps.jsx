@@ -1,10 +1,23 @@
-import React from 'react';
-import { useLoaderData } from 'react-router';
+import React, { useState } from 'react';
+import { Navigate, useLoaderData } from 'react-router';
 import AllApp from './AllApp';
+import NoAppsFound from './NoAppsFound';
 
 const Apps = () => {
 
+    
     const appsdata = useLoaderData();
+    const [search , setSearch] = useState('')
+
+    const term = search.trim().toLowerCase();
+    const searchApps = term
+    ? appsdata.filter(data => data.title.toLowerCase().includes(term))
+    : appsdata;
+
+    const handleReset = () => {
+    setSearch('');
+    Navigate('/apps'); 
+    };
 
     return (
         <div className='bg-[#F1F5E8]'>
@@ -16,8 +29,8 @@ const Apps = () => {
                 <div>
                     <div className='flex justify-between items-center mt-10 mb-4'>
 
-                        <h3 className='font-bold text-xl'>() Apps Found</h3>
-
+                        <h3 className='font-bold text-xl'>({searchApps.length}) Apps Found</h3>
+                        {/* Search Bar */}
                         <div>
                             <label className="input">
                                 <svg className="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
@@ -32,17 +45,19 @@ const Apps = () => {
                                     <path d="m21 21-4.3-4.3"></path>
                                     </g>
                                 </svg>
-                                <input type="search" required placeholder="Search" />
-                                </label>
+                                <input value={search} onChange={(e) => setSearch(e.target.value)} type="search" required placeholder="Search Apps" />
+                            </label>
                         </div>
 
                     </div>
 
-                    <div className='pb-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4'>
-                        {
-                            appsdata.map ( data => <AllApp key={data.id} data={data}></AllApp> )
-                        }
-                    </div>
+                    <div className="pb-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            {searchApps.length > 0 ? (
+              searchApps.map((data) => <AllApp key={data.id} data={data} />)
+            ) : (
+              <NoAppsFound handleReset={handleReset}></NoAppsFound>
+            )}
+          </div>
                 </div>
             </div>
         </div>
