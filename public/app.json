@@ -1,14 +1,14 @@
 [
   {
-    "image": "https://ibb.co/shsqg7q",
+    "image": "https://i.ibb.co/TZPtwyt/Whatsapp-Feature.webp",
     "title": "WhatsApp Messenger",
     "companyName": "WhatsApp LLC",
     "id": 1,
     "description": "Simple, reliable, private messaging and calling app for staying connected.",
     "size": 45,
-    "reviews": 185000000,
+    "reviews": 4.0,
     "ratingAvg": 4.3,
-    "downloads": 5000000000,
+    "downloads": "5M",
     "ratings": [
       { "name": "1 star", "count": 4000000 },
       { "name": "2 star", "count": 3000000 },
@@ -18,7 +18,7 @@
     ]
   },
   {
-    "image": "https://ibb.co/HLwdVC82",
+    "image": "https://i.ibb.co/fV6v29wS/INSTRAGRAM.jpg",
     "title": "Instagram",
     "companyName": "Instagram",
     "id": 2,
@@ -26,7 +26,7 @@
     "size": 60,
     "reviews": 150000000,
     "ratingAvg": 4.0,
-    "downloads": 5000000000,
+    "downloads": "3M",
     "ratings": [
       { "name": "1 star", "count": 6000000 },
       { "name": "2 star", "count": 4000000 },
@@ -36,7 +36,7 @@
     ]
   },
   {
-    "image": "https://ibb.co/BH4Ypp5g",
+    "image": "https://i.ibb.co/wZJ2kkFK/tiktok.jpg",
     "title": "TikTok",
     "companyName": "TikTok Pte. Ltd.",
     "id": 3,
@@ -44,7 +44,7 @@
     "size": 90,
     "reviews": 120000000,
     "ratingAvg": 4.4,
-    "downloads": 1000000000,
+    "downloads": "2M",
     "ratings": [
       { "name": "1 star", "count": 3000000 },
       { "name": "2 star", "count": 2000000 },
@@ -54,7 +54,7 @@
     ]
   },
   {
-    "image": "https://ibb.co/Wv1QpkG9",
+    "image": "https://i.ibb.co/QvGZjPpB/Spotify.jpg",
     "title": "Spotify",
     "companyName": "Spotify AB",
     "id": 4,
@@ -62,7 +62,7 @@
     "size": 50,
     "reviews": 29000000,
     "ratingAvg": 4.5,
-    "downloads": 1000000000,
+    "downloads": "4M",
     "ratings": [
       { "name": "1 star", "count": 200000 },
       { "name": "2 star", "count": 400000 },
@@ -72,7 +72,7 @@
     ]
   },
   {
-    "image": "https://ibb.co/9kqhnh3X",
+    "image": "https://variety.com/wp-content/uploads/2022/07/YouTube-Alphabet-earnings.jpg",
     "title": "YouTube",
     "companyName": "Google LLC",
     "id": 5,
@@ -80,7 +80,7 @@
     "size": 42,
     "reviews": 145000000,
     "ratingAvg": 4.2,
-    "downloads": 10000000000,
+    "downloads": "2M",
     "ratings": [
       { "name": "1 star", "count": 5000000 },
       { "name": "2 star", "count": 4000000 },
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "image": "https://ibb.co/Y4DBvq0X",
+    "image": "https://i.ibb.co/VWsTMbZ6/Telegram-review.png",
     "title": "Telegram",
     "companyName": "Telegram FZ-LLC",
     "id": 6,
@@ -98,7 +98,7 @@
     "size": 35,
     "reviews": 11000000,
     "ratingAvg": 4.6,
-    "downloads": 1000000000,
+    "downloads": "3M",
     "ratings": [
       { "name": "1 star", "count": 200000 },
       { "name": "2 star", "count": 150000 },
@@ -108,7 +108,7 @@
     ]
   },
   {
-    "image": "https://ibb.co/23jWwZwp",
+    "image": "https://i.ibb.co/5h5GdKdJ/Snapchat.jpg",
     "title": "Snapchat",
     "companyName": "Snap Inc",
     "id": 7,
@@ -116,7 +116,7 @@
     "size": 70,
     "reviews": 32000000,
     "ratingAvg": 4.1,
-    "downloads": 1000000000,
+    "downloads": "4M",
     "ratings": [
       { "name": "1 star", "count": 1000000 },
       { "name": "2 star", "count": 700000 },
@@ -126,7 +126,7 @@
     ]
   },
   {
-    "image": "https://ibb.co/JWv871m0",
+    "image": "https://i.ibb.co/SDtHnj5W/Netflix.webp",
     "title": "Netflix",
     "companyName": "Netflix, Inc.",
     "id": 8,
@@ -134,7 +134,7 @@
     "size": 60,
     "reviews": 13000000,
     "ratingAvg": 4.4,
-    "downloads": 1000000000,
+    "downloads": "3M",
     "ratings": [
       { "name": "1 star", "count": 300000 },
       { "name": "2 star", "count": 250000 },
@@ -144,7 +144,7 @@
     ]
   },
   {
-    "image": "https://ibb.co/pgyQgRX",
+    "image": "https://i.ibb.co/Cq26qM0/Facebook.jpg",
     "title": "Facebook",
     "companyName": "Meta Platforms, Inc.",
     "id": 9,
@@ -162,7 +162,7 @@
     ]
   },
   {
-    "image": "https://ibb.co/ZpSJQj4Q",
+    "image": "https://i.ibb.co/dwtcNTCN/Twitter-X.jpg",
     "title": "Twitter (X)",
     "companyName": "X Corp.",
     "id": 10,
@@ -180,7 +180,7 @@
     ]
   },
   {
-    "image": "https://ibb.co/PZsGzZtK",
+    "image": "https://i.ibb.co/VW0YpW3R/Amazon-Shopping.jpg",
     "title": "Amazon Shopping",
     "companyName": "Amazon Mobile LLC",
     "id": 11,
@@ -198,7 +198,7 @@
     ]
   },
   {
-    "image": "https://ibb.co/9HZZY9V6",
+    "image": "https://i.ibb.co/YB00j7ym/Google-Maps.jpg",
     "title": "Google Maps",
     "companyName": "Google LLC",
     "id": 12,
@@ -216,7 +216,7 @@
     ]
   },
   {
-    "image": "https://ibb.co/QjTcBkZS",
+    "image": "https://i.ibb.co/YT1W9X6n/PUBG-MOBILE.jpg",
     "title": "PUBG MOBILE",
     "companyName": "Level Infinite",
     "id": 13,
@@ -234,7 +234,7 @@
     ]
   },
   {
-    "image": "https://ibb.co/1f4FdnRq",
+    "image": "https://i.ibb.co/Kj8TLGVq/Subway-Surfers.jpg",
     "title": "Subway Surfers",
     "companyName": "SYBO Games",
     "id": 14,
@@ -252,7 +252,7 @@
     ]
   },
   {
-    "image": "https://ibb.co/nqnPrdkP",
+    "image": "https://i.ibb.co/0pFsq4Js/Candy-Crush-Saga.jpg",
     "title": "Candy Crush Saga",
     "companyName": "King",
     "id": 15,
@@ -270,7 +270,7 @@
     ]
   },
   {
-    "image": "https://ibb.co/7NCHNK2Y",
+    "image": "https://i.ibb.co/6Jw2JFgn/Zoom.jpg",
     "title": "Zoom",
     "companyName": "Zoom Video Communications, Inc.",
     "id": 16,

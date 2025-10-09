@@ -28,7 +28,7 @@ const TrendingApp = ({trendingData}) => {
                     {/* Button Section */}
                     <div className='mt-10 flex items-center justify-center'>
 
-                        <Link className='btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white rounded-lg'>Show All</Link>
+                        <Link to={'/apps'} className='btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white rounded-lg'>Show All</Link>
 
                     </div>
 

@@ -8,6 +8,7 @@ import Home from './Component/Home/Home.jsx'
 import Apps from './Component/Apps/Apps.jsx'
 import Installation from './Component/Installation/Installation.jsx'
 import ErrorPage from './Component/Errorpage/ErrorPage.jsx'
+import TrendingAppDetails from './Component/Home/TrendingAppDetails.jsx'
 
 
 
@@ -33,6 +34,16 @@ const router = createBrowserRouter([
       {
         path:'installation',
          Component: Installation
+      },
+      {
+        path:'apps/:appsId',
+        loader: ({params}) => fetch(`/trendingApp.json/${params.id}`),
+        Component: TrendingAppDetails,
+      },
+      {
+        path: 'apps/:appsId',
+        loader: ({params}) => fetch(`/app.json/${params.id}`),
+        Component: TrendingAppDetails,
       }
     ]
   }
