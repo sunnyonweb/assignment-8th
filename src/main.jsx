@@ -10,6 +10,7 @@ import Installation from './Component/Installation/Installation.jsx'
 import ErrorPage from './Component/Errorpage/ErrorPage.jsx'
 import TrendingAppDetails from './Component/Home/TrendingAppDetails.jsx'
 import AppDetails from './Component/Apps/AppDetails.jsx'
+import LoadingSpinner from './Component/LoadingSpinner/LoadingSpinner.jsx'
 
 
 
@@ -19,16 +20,17 @@ const router = createBrowserRouter([
     path:'/',
     Component: Root,
     errorElement:<ErrorPage/>,
-    hydrateFallbackElement: <span className="loading loading-spinner text-success"></span>,
+    hydrateFallbackElement: <LoadingSpinner></LoadingSpinner>,
     
     children: [
       {
         index: true,
+        path:'/',
         loader: () => fetch('/trendingApp.json'),
         Component: Home
       },
       {
-        path:'apps',
+        path:'/apps',
         loader: () => fetch('/app.json'),
         Component: Apps
       },
@@ -37,7 +39,7 @@ const router = createBrowserRouter([
          Component: Installation
       },
       {
-         path: 'trending/:appsId',
+         path: '/trending/:appsId',
         loader: ({ params }) =>
           fetch('/trendingApp.json')
             .then(res => res.json())
@@ -45,7 +47,7 @@ const router = createBrowserRouter([
          Component: TrendingAppDetails,
       },
       {
-        path: 'apps/:appsId',
+        path: '/apps/:appsId',
         loader: ({ params }) =>
           fetch('/app.json')
             .then(res => res.json())

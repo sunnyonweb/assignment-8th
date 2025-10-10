@@ -2,7 +2,7 @@ import React from 'react';
 
 const Trusted = () => {
     return (
-        <div className='bg-gradient-to-r from-[#632EE3] to-[#9F62F2] py-10 flex flex-col items-center justify-center'>
+        <div className='bg-gradient-to-r from-[#632EE3] to-[#9F62F2] py-14 flex flex-col items-center justify-center'>
             <div className='text-center'>
                 <h2 className='text-white text-4xl font-bold'>
                     Truster By Millions, Build For You

@@ -14,7 +14,7 @@ const Banner = () => {
                     Apps
                 </h1>
                 <p className='mt-4 text-[#627382]'>
-                    At HERO.IO, we craft innovative apps designed to make everyday life simpler, smarter, and more exciting. Our goal is to turn your ideas into digital experiences that truly make an impact.
+                    At HERO.IO, we craft innovative apps designed to make everyday life simpler, smarter, and more exciting. <br/> Our goal is to turn your ideas into digital experiences that truly make an impact.
                 </p>
                 <div className='space-x-3 mt-8'>
 

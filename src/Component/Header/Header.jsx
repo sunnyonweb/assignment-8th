@@ -41,7 +41,7 @@ const Header = () => {
                     </ul>
                 </div>
                 <div className="navbar-end">
-                    <a href='https://github.com/sunnyonweb' className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white rounded-lg">
+                    <a target="_blank" href='https://github.com/sunnyonweb' className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white rounded-lg">
                         <img src={gitlogo} alt="" />
                         Contribute
                         </a>

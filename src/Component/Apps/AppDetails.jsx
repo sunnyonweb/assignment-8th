@@ -6,34 +6,41 @@ import lImg from '../../assets/icon-review.png';
 import RatingsChart from '../Home/RatingsChart';
 import { useLocalStorage } from '../../Hook/useLocalStorage'; 
 import toast from 'react-hot-toast'; 
+import LoadingSpinner from '../LoadingSpinner/LoadingSpinner';
 
 const AppDetails = () => {
   const app = useLoaderData(); 
 
-  
   const [installedApps, setInstalledApps] = useLocalStorage('installedApps', []); 
-
-  
   const [isInstalled, setIsInstalled] = useState(false);
+  const [loading, setLoading] = useState(true); 
 
-  
   useEffect(() => {
-    if (app && installedApps.find(a => a.id === app.id)) {
-      setIsInstalled(true);
+    if (app) {
+      setLoading(false); 
+      if (installedApps.find(a => a.id === app.id)) {
+        setIsInstalled(true);
+      }
     }
   }, [app, installedApps]);
+
+  
+  if (loading) {
+    return (
+      <LoadingSpinner></LoadingSpinner>
+    );
+  }
 
   if (!app) return <p className="text-center mt-20">App not found</p>;
 
   const { image, title, downloads, ratingAvg, companyName, description, size, reviews, ratings } = app;
 
-  // 
   const handleInstall = () => {
     if (!installedApps.find(a => a.id === app.id)) {
       const updatedApps = [...installedApps, app];
-      setInstalledApps(updatedApps); // 
-      setIsInstalled(true); // 
-      toast.success(`${title} installed successfully!`); 
+      setInstalledApps(updatedApps);
+      setIsInstalled(true);
+      toast.success(`${title} installed successfully!`);
     }
   };
 
@@ -81,15 +88,14 @@ const AppDetails = () => {
             </div>
 
             <div>
-              
               <button
-                onClick={handleInstall} 
-                disabled={isInstalled} 
+                onClick={handleInstall}
+                disabled={isInstalled}
                 className={`mt-6 font-semibold px-6 py-3 rounded-lg inline-block ${
                   isInstalled ? 'bg-gray-400 cursor-not-allowed' : 'bg-[#00D390] text-white'
                 }`}
               >
-                {isInstalled ? 'Installed' : `Install Now (${size} MB)`} 
+                {isInstalled ? 'Installed' : `Install Now (${size} MB)`}
               </button>
             </div>
           </div>

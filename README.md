@@ -1,16 +1,7 @@
-# React + Vite
+Cool App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Cool App is a modern React Single Page Application (SPA) that allows users to explore, search, and manage trending applications. Users can view all available apps, install their favorite ones, and keep track of installed apps in a dedicated installation page. Each app has a detailed page showing downloads, ratings, reviews, and description.
 
-Currently, two official plugins are available:
+The project features a clean and responsive design, sorting options for installed apps by downloads, search functionality, and smooth navigation powered by React Router. Installed apps are stored locally in the browser for persistence, and users receive toast notifications when apps are installed or uninstalled.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project is built using React, Tailwind CSS, and React Router, providing a fast and modern user experience for browsing and managing applications.
